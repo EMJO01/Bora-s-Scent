@@ -487,6 +487,11 @@ footer {
   background:#06040F; border-top:1px solid rgba(212,168,67,0.1);
   display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;
 }
+
+footer .brand {
+  color: var(--purple);
+}
+
 .f-logo { font-family:'Playfair Display',serif; font-size:18px; font-weight:700; color:var(--gold2); }
 .f-copy { font-size:11px; color:var(--muted); letter-spacing:0.08em; }
 .f-wa {
